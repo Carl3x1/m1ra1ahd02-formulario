@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Regresar</a>
+        </nav>
+    </header>
+    <main>
+        <br>
+        <table border="1" width="30%" style="text-align: center; margin:auto">
+            <tr>
+                <th>
+                    <h2>Registrarse</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <form action="index.html" width="200px">
+                        <label for="txtNombre">Nombre(a)</label>
+                        <br>
+                        <input type="text" name="txtNombre" id="txtNombre">
+                        <br>
+                        <label for="txtApellido"></label>Apellido(s)
+                        <br>
+                        <input type="text" name="txtApellido" id="txtApellido">
+                        <br>
+                        <label for="txtApellido">Telefono</label>
+                        <br>
+                        <input type="text" name="txtTelefono" id="txtTelefono">
+                        <br>
+                        <label for="dtFechaNacimiento">Fecha de Nacimiento</label>
+                        <br>
+                        <input type="date" name="dtFechaNacimiento" id="dtFechaNacimiento">
+                        <br>
+                        <label for="optGenero">Genero</label>
+                        <br>
+                        <label for="optGeneroFemenino">Femenino</label>
+                        <input type="radio" name="optGenero" id="optGeneroFemenino">
+                        <label for="optGeneroMasculino">Masculino</label>
+                        <input type="radio" name="optGenero" id="optGeneroMasculino">
+                        <br>
+                        Intereses
+                        <br>
+                        <label>
+                            <input type="checkbox" name="Intereses" id="educacion">Educación
+                        </label>
+                        <label>
+                            <input type="checkbox" name="intereses" id="deportes">Deportes
+                        </label>
+                        <label>
+                            <input type="checkbox" name="intereses" id="Arte">Arte
+                        </label>
+                        <label>
+                            <input type="checkbox" name="intereses" id="ocio">Ocio
+                        </label>
+                        <br>
+                        Nivel Academico
+                        <br>
+                        <select name="1stNivelAcademico" id="1stNivelAcademico">
+                            <option value="1">Sin estudios</option>
+                            <option value="2">Primaria</option>
+                            <option value="3">Básicos</option>
+                            <option value="4">Diversificado</option>
+                            <option value="5">Técnico</option>
+                            <option value="6">Lincenciatura</option>
+                            <option value="7">Maestría</option>
+                            <option value="8">Doctorado</option>
+                        </select>
+                        <br>
+                        <label for="txtEmail">Correo electrónico</label>
+                        <br>
+                        <input type="email" name="txtEmail" id="txtEmail">
+                        <br>
+                        <button type="submit">Registrarse</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </main>
+</body>
+</html>
